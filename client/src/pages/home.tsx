@@ -12,9 +12,9 @@ import FloatingLineButton from "@/components/floating-line-button";
 export default function Home() {
   return (
     <div className="min-h-screen">
+      <AnnouncementSection />
       <Navigation />
       <HeroSection />
-      <AnnouncementSection />
       <ServicesSection />
       <PricingSection />
       <GallerySection />
