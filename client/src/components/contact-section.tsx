@@ -56,15 +56,21 @@ export default function ContactSection() {
   });
 
   const handleLineContact = () => {
-    // In a real implementation, this would open LINE app or redirect to LINE official account
-    alert("即將開啟 LINE 官方帳號進行諮詢");
+    // Create direct LINE contact with consultation message
+    const message = encodeURIComponent("您好！我想預約諮詢精品皮革護理服務，請問如何安排？");
+    window.open(`https://line.me/R/msg/text/?${message}`, "_blank");
   };
 
   const handleLineRedirect = () => {
     // Create pre-filled LINE message based on form data
-    const message = `您好，我想諮詢${formData.service || '服務'}：\n\n姓名：${formData.name}\n電話：${formData.phone}\n需求：${formData.description}`;
-    // In a real implementation, this would redirect to LINE with the message
-    alert(`即將轉至LINE並預填訊息：\n${message}`);
+    const message = encodeURIComponent(`您好，我想諮詢${formData.service || '服務'}：
+
+姓名：${formData.name}
+電話：${formData.phone}
+需求：${formData.description}
+
+請協助我安排後續的服務評估，謝謝！`);
+    window.open(`https://line.me/R/msg/text/?${message}`, "_blank");
   };
 
   const handleSubmit = (e: React.FormEvent) => {

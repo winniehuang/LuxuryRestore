@@ -2,8 +2,9 @@ import { Button } from "@/components/ui/button";
 
 export default function FloatingLineButton() {
   const handleLineContact = () => {
-    // In a real implementation, this would open LINE app or redirect to LINE official account
-    alert("即將開啟 LINE 官方帳號進行諮詢");
+    // Create direct LINE contact flow
+    const message = encodeURIComponent("您好！我需要精品皮革護理服務的諮詢。");
+    window.open(`https://line.me/R/msg/text/?${message}`, "_blank");
   };
 
   return (

@@ -24,8 +24,9 @@ export default function Navigation() {
   };
 
   const handleLineContact = () => {
-    // In a real implementation, this would open LINE app or redirect to LINE official account
-    alert("即將開啟 LINE 官方帳號進行諮詢");
+    // Create engaging LINE contact with pre-filled consultation message
+    const message = encodeURIComponent("您好！我想了解鞋博士的精品皮革護理服務，請問可以協助報價嗎？");
+    window.open(`https://line.me/R/msg/text/?${message}`, "_blank");
   };
 
   return (

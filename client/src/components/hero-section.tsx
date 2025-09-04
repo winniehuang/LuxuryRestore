@@ -10,8 +10,9 @@ export default function HeroSection() {
   };
 
   const handleLineConsultation = () => {
-    // In a real implementation, this would open LINE app or redirect to LINE official account
-    alert("即將開啟 LINE 官方帳號進行諮詢");
+    // Create engaging LINE consultation flow
+    const message = encodeURIComponent("您好！我想了解精品皮革護理服務，請協助我評估需求和報價。");
+    window.open(`https://line.me/R/msg/text/?${message}`, "_blank");
   };
 
   const scrollToNextSection = () => {
