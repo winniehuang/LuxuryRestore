@@ -5,6 +5,7 @@ A luxury leather care service website built with React and Express.js. The appli
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
+Programming background: Visual Studio, HTML, and C# development experience.
 
 # System Architecture
 
