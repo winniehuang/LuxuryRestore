@@ -14,13 +14,15 @@ export default function Home() {
     <div className="min-h-screen">
       <AnnouncementSection />
       <Navigation />
-      <HeroSection />
-      <ServicesSection />
-      <PricingSection />
-      <GallerySection />
-      <ProcessSection />
-      <ContactSection />
-      <Footer />
+      <div style={{ paddingTop: 'var(--banner-height, 0px)' }}>
+        <HeroSection />
+        <ServicesSection />
+        <PricingSection />
+        <GallerySection />
+        <ProcessSection />
+        <ContactSection />
+        <Footer />
+      </div>
       <FloatingLineButton />
     </div>
   );

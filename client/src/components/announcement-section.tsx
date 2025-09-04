@@ -35,7 +35,18 @@ export default function AnnouncementSection() {
 
   const handleCloseBanner = () => {
     setShowTopBanner(false);
+    // Reset CSS variable when banner is closed
+    document.documentElement.style.setProperty('--banner-height', '0px');
   };
+
+  // Update CSS variable when banner shows/hides
+  useEffect(() => {
+    if (showTopBanner) {
+      document.documentElement.style.setProperty('--banner-height', '40px');
+    } else {
+      document.documentElement.style.setProperty('--banner-height', '0px');
+    }
+  }, [showTopBanner]);
 
   const instagramPosts = [
     {
@@ -60,7 +71,7 @@ export default function AnnouncementSection() {
     <>
       {/* Top Banner */}
       {showTopBanner && (
-        <div className="bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 px-4 relative" data-testid="top-banner">
+        <div className="fixed top-0 left-0 right-0 z-40 bg-gradient-to-r from-purple-500 to-pink-500 text-white py-2 px-4 shadow-lg" data-testid="top-banner">
           <div className="max-w-7xl mx-auto flex items-center justify-between">
             <div className="flex items-center space-x-2 text-sm">
               <Instagram className="w-4 h-4" />

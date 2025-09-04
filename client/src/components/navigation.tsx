@@ -30,9 +30,9 @@ export default function Navigation() {
   };
 
   return (
-    <nav className={`fixed w-full top-0 z-50 transition-all duration-300 ${
+    <nav className={`fixed w-full z-50 transition-all duration-300 ${
       isScrolled ? "glass-effect border-b border-border" : "bg-transparent"
-    }`}>
+    }`} style={{ top: 'var(--banner-height, 0px)' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center space-x-2">
