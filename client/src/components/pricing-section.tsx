@@ -3,21 +3,21 @@ import { Shield } from "lucide-react";
 
 export default function PricingSection() {
   const shoesPricing = [
-    { service: "精品鞋款", cleaning: "NT$ 550", coating: "NT$ 500" }
+    { service: "精品鞋款", cleaning: "NT$ 550up", coating: "NT$ 500up" }
   ];
 
   const bagsPricing = [
-    { type: "精品包", small: "NT$ 900", medium: "NT$ 1,100", large: "NT$ 1,300" },
-    { type: "帆布、牛仔精品包", small: "NT$ 1,600", medium: "NT$ 1,800", large: "NT$ 2,000" },
-    { type: "LV苯染皮材質", small: "NT$ 1,900", medium: "NT$ 2,100", large: "NT$ 2,300" },
-    { type: "香奈兒、愛馬仕", small: "NT$ 1,900", medium: "NT$ 2,200", large: "NT$ 2,500" }
+    { type: "精品包", small: "NT$ 900up", medium: "NT$ 1,100up", large: "NT$ 1,300up" },
+    { type: "帆布、牛仔精品包", small: "NT$ 1,600up", medium: "NT$ 1,800up", large: "NT$ 2,000up" },
+    { type: "LV苯染皮材質", small: "NT$ 1,900up", medium: "NT$ 2,100up", large: "NT$ 2,300up" },
+    { type: "香奈兒、愛馬仕", small: "NT$ 1,900up", medium: "NT$ 2,200up", large: "NT$ 2,500up" }
   ];
 
   const walletPricing = [
-    { type: "精品短夾", price: "NT$ 1,000" },
-    { type: "精品中長夾", price: "NT$ 1,200" },
-    { type: "香奈兒、愛馬仕短夾", price: "NT$ 1,500" },
-    { type: "香奈兒、愛馬仕中長夾", price: "NT$ 2,000" }
+    { type: "精品短夾", price: "NT$ 1,000up" },
+    { type: "精品中長夾", price: "NT$ 1,200up" },
+    { type: "香奈兒、愛馬仕短夾", price: "NT$ 1,500up" },
+    { type: "香奈兒、愛馬仕中長夾", price: "NT$ 2,000up" }
   ];
 
   const colorRestorationPricing = [
@@ -29,24 +29,24 @@ export default function PricingSection() {
 
   const coatingServices = {
     addon: [
-      { type: "精品鞋", price: "NT$ 500" },
-      { type: "精品包、皮衣", price: "NT$ 1,500" },
-      { type: "香奈兒、愛馬仕", price: "NT$ 2,500" },
-      { type: "皮夾", price: "NT$ 800" }
+      { type: "精品鞋", price: "NT$ 500up" },
+      { type: "精品包、皮衣", price: "NT$ 1,500up" },
+      { type: "香奈兒、愛馬仕", price: "NT$ 2,500up" },
+      { type: "皮夾", price: "NT$ 800up" }
     ],
     full: [
-      { type: "精品鞋", price: "NT$ 2,000" },
-      { type: "精品包、皮衣", price: "NT$ 3,000" },
-      { type: "香奈兒、愛馬仕", price: "NT$ 4,500" },
-      { type: "皮夾", price: "NT$ 2,000" }
+      { type: "精品鞋", price: "NT$ 2,000up" },
+      { type: "精品包、皮衣", price: "NT$ 3,000up" },
+      { type: "香奈兒、愛馬仕", price: "NT$ 4,500up" },
+      { type: "皮夾", price: "NT$ 2,000up" }
     ]
   };
 
   const specialPricing = [
-    { type: "精品後背包（不分尺寸）", price: "NT$ 2,500" },
-    { type: "LV三合一款", price: "NT$ 2,200" },
-    { type: "精品旅行袋（不分尺寸）", price: "NT$ 2,500" },
-    { type: "LV苯染皮行李袋", price: "NT$ 3,500" }
+    { type: "精品後背包（不分尺寸）", price: "NT$ 2,500up" },
+    { type: "LV三合一款", price: "NT$ 2,200up" },
+    { type: "精品旅行袋（不分尺寸）", price: "NT$ 2,500up" },
+    { type: "LV苯染皮行李袋", price: "NT$ 3,500up" }
   ];
 
   return (

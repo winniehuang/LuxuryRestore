@@ -7,8 +7,8 @@ export default function ServicesSection() {
       title: "精品鞋履清潔",
       description: "專業清潔各式精品鞋款，恢復原有光澤與質感",
       features: [
-        "基礎清潔 NT$550",
-        "鍍膜保護 NT$500",
+        "基礎清潔 NT$550up",
+        "鍍膜保護 NT$500up",
         "一年保固服務"
       ]
     },
@@ -17,9 +17,9 @@ export default function ServicesSection() {
       title: "精品包包護理",
       description: "依尺寸提供不同等級的專業清潔護理服務",
       features: [
-        "35cm以下 NT$900",
-        "35-45cm NT$1,100",
-        "45cm以上 NT$1,300"
+        "35cm以下 NT$900up",
+        "35-45cm NT$1,100up",
+        "45cm以上 NT$1,300up"
       ]
     },
     {
@@ -27,8 +27,8 @@ export default function ServicesSection() {
       title: "顏色修復染色",
       description: "專業補色技術，讓受損皮革重獲新生",
       features: [
-        "皮革類 NT$4,000起",
-        "漆皮 NT$6,000起",
+        "皮革類 NT$4,000up",
+        "漆皮 NT$6,000up",
         "依圖片評估報價"
       ]
     },
@@ -37,8 +37,8 @@ export default function ServicesSection() {
       title: "行李箱修復",
       description: "專業旅行箱護理，讓您的旅程更加優雅",
       features: [
-        "精品旅行袋 NT$2,500",
-        "LV苯染皮 NT$3,500",
+        "精品旅行袋 NT$2,500up",
+        "LV苯染皮 NT$3,500up",
         "全面檢修服務"
       ]
     }
