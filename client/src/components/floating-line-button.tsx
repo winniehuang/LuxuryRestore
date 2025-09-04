@@ -11,7 +11,7 @@ export default function FloatingLineButton() {
     <div className="fixed bottom-6 right-6 z-50">
       <Button
         onClick={handleLineContact}
-        className="bg-[#00B900] hover:bg-[#00A000] text-white w-14 h-14 rounded-xl shadow-lg hover-lift flex items-center justify-center transition-all duration-300"
+        className="line-button text-white w-14 h-14 rounded-full shadow-lg hover-lift flex items-center justify-center"
         data-testid="floating-line-button"
       >
         <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
