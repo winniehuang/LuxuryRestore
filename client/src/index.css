@@ -109,8 +109,15 @@
   }
   
   .line-button {
-    background: linear-gradient(135deg, var(--line-green) 0%, var(--line-green-dark) 100%);
-    box-shadow: 0 4px 20px rgba(0, 195, 0, 0.3);
+    background: linear-gradient(135deg, #06C755 0%, #05B048 100%);
+    box-shadow: 0 4px 20px rgba(6, 199, 85, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .line-button:hover {
+    background: linear-gradient(135deg, #05B048 0%, #049F3E 100%);
+    box-shadow: 0 6px 25px rgba(6, 199, 85, 0.35);
+    transform: translateY(-2px);
   }
   
   .pricing-highlight {

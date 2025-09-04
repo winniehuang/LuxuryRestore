@@ -1,5 +1,6 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
+import AnnouncementSection from "@/components/announcement-section";
 import ServicesSection from "@/components/services-section";
 import PricingSection from "@/components/pricing-section";
 import GallerySection from "@/components/gallery-section";
@@ -13,6 +14,7 @@ export default function Home() {
     <div className="min-h-screen">
       <Navigation />
       <HeroSection />
+      <AnnouncementSection />
       <ServicesSection />
       <PricingSection />
       <GallerySection />
